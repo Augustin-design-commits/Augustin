@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "initialization": "module",
+  "canvases": [
+    {
+      "id": "project-canvas",
+      "displayName": "Project Status",
+      "description": "Shows the current Git branch and working tree status for this project.",
+      "actions": [
+        {
+          "name": "refresh_status",
+          "description": "Refresh the project Git status shown in the dashboard"
+        }
+      ]
+    }
+  ]
+}
